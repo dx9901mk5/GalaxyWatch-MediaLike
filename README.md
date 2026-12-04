@@ -40,7 +40,7 @@
 ```
 adb pair <手錶IP>:<配對埠>
 adb connect <手錶IP>:<連線埠>
-adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.3.0.apk
+adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.3.1.apk
 ```
 
 ## 首次設定
@@ -56,11 +56,17 @@ adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.3.0.apk
 
 第一次更新時，系統會要求允許本 App 安裝應用程式。安裝時 App 會自動關閉，**更新後請開啟一次手機 App**，讓通知監聽恢復連線。
 
+## 待播清單讀不到時
+
+播放音樂後，在手機 App 的「診斷紀錄」按「產生紀錄並用 Gmail 寄出」。App 會開好一封寄給開發者的草稿，你看過內容再按送出。有啟動 [Shizuku](https://shizuku.rikka.app/) 時會多收集系統的媒體資訊；沒有也能使用。
+
 ## 權限與隱私
 
 - **通知存取權**：用來讀取目前播放的曲目、封面，以及找到播放器的點讚按鈕。
 - **網路**：只用於向 GitHub 查詢與下載新版。
 - 曲目資訊與封面只在你的手機和手錶之間傳送，不會上傳到任何伺服器；App 沒有廣告，也沒有追蹤。
+- **診斷紀錄**：只有你主動產生並按下送出才會寄出。內容是播放中的歌曲、播放器開放的介面與歌單名稱，不含密碼和其他通知。
+- **Shizuku**（選用）：只在產生診斷紀錄時讀取系統的媒體資訊。
 
 ## 聲明
 
