@@ -39,7 +39,7 @@
 ```
 adb pair <手錶IP>:<配對埠>
 adb connect <手錶IP>:<連線埠>
-adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.2.0.apk
+adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.2.1.apk
 ```
 
 ## 首次設定
@@ -53,7 +53,7 @@ adb -s <手錶IP>:<連線埠> install -r GalaxyWatch-MediaLike-watch-v1.2.0.apk
 - **手機**：App 內「App 更新 → 檢查並更新」。
 - **手錶**：開啟 App 後往上滑到更新頁，點「檢查並更新」。
 
-第一次更新時，系統會要求允許本 App 安裝應用程式。安裝時 App 會自動關閉，完成後重新開啟即可。
+第一次更新時，系統會要求允許本 App 安裝應用程式。安裝時 App 會自動關閉，**更新後請開啟一次手機 App**，讓通知監聽恢復連線。
 
 ## 權限與隱私
 
