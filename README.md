@@ -1,5 +1,7 @@
 # GalaxyWatch-MediaLike
 
+<img src="images/icon512.png" width="96" align="right">
+
 [繁體中文](#繁體中文) ｜ [简体中文](#简体中文) ｜ [English](#english) ｜ [日本語](#日本語)
 
 ---
@@ -9,6 +11,22 @@
 **Samsung Galaxy Watch 專用**的媒體遙控器，補上三星原廠媒體控制器沒有的功能。
 
 > 只適用三星 Galaxy Watch（Wear OS）。其他品牌的公版 Wear OS 手錶，內建媒體控制器本來就有點讚，不需要安裝。
+
+![](images/feature_zh-TW.png)
+
+### 展示影片
+
+[![展示影片](https://img.youtube.com/vi/MkpBIh0Peg0/hqdefault.jpg)](https://youtu.be/MkpBIh0Peg0)
+
+### 畫面
+
+| 手錶 | | |
+|---|---|---|
+| <img src="images/watch_zh-TW_1remote.png" width="220"> | <img src="images/watch_zh-TW_2liked.png" width="220"> | <img src="images/watch_zh-TW_3upnext.png" width="220"> |
+
+| 手機 | | |
+|---|---|---|
+| <img src="images/phone_zh-TW_1media.png" width="220"> | <img src="images/phone_zh-TW_2watchface.png" width="220"> | <img src="images/phone_zh-TW_3store.png" width="220"> |
 
 ### 特色
 
@@ -34,6 +52,8 @@
 3. 在手機安裝 App：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
 4. 打開手機 App，在「手錶狀態」下方按「在手錶上安裝」，再到手錶上按「安裝」。（封閉測試期間，手錶的 Play 商店搜尋不到這個 App。）
 
+請在 14 天測試期間保留 App，不要解除安裝（Google 規定要有測試人員連續測試 14 天）。
+
 ### 隱私
 
 播放資訊與封面只在你的手機和手錶之間傳送，不會上傳到任何伺服器。
@@ -45,6 +65,22 @@
 **Samsung Galaxy Watch 专用**的媒体遥控器，补上三星原厂媒体控制器没有的功能。
 
 > 只适用三星 Galaxy Watch（Wear OS）。其他品牌的标准 Wear OS 手表，自带媒体控制器本来就能点赞，无需安装。
+
+![](images/feature_zh-CN.png)
+
+### 演示视频
+
+[![演示视频](https://img.youtube.com/vi/yIC2BPhmKcI/hqdefault.jpg)](https://youtu.be/yIC2BPhmKcI)
+
+### 界面
+
+| 手表 | | |
+|---|---|---|
+| <img src="images/watch_zh-CN_1remote.png" width="220"> | <img src="images/watch_zh-CN_2liked.png" width="220"> | <img src="images/watch_zh-CN_3upnext.png" width="220"> |
+
+| 手机 | | |
+|---|---|---|
+| <img src="images/phone_zh-CN_1media.png" width="220"> | <img src="images/phone_zh-CN_2watchface.png" width="220"> | <img src="images/phone_zh-CN_3store.png" width="220"> |
 
 ### 特色
 
@@ -70,6 +106,8 @@
 3. 在手机安装应用：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
 4. 打开手机应用，在“手表状态”下方点“在手表上安装”，再到手表上点“安装”。（封闭测试期间，手表的 Play 商店搜索不到这个应用。）
 
+请在 14 天测试期间保留应用，不要卸载（Google 规定测试人员需连续测试 14 天）。
+
 ### 隐私
 
 播放信息与封面只在你的手机和手表之间传输，不会上传到任何服务器。
@@ -81,6 +119,22 @@
 A media remote **made for Samsung Galaxy Watch**, adding what Samsung's built-in media controller is missing.
 
 > Samsung Galaxy Watch (Wear OS) only. Other Wear OS watches already have a Like button in their built-in media controls, so they do not need this app.
+
+![](images/feature_en-US.png)
+
+### Demo video
+
+[![Demo video](https://img.youtube.com/vi/grAs7mNaSz4/hqdefault.jpg)](https://youtu.be/grAs7mNaSz4)
+
+### Screenshots
+
+| Watch | | |
+|---|---|---|
+| <img src="images/watch_en-US_1remote.png" width="220"> | <img src="images/watch_en-US_2liked.png" width="220"> | <img src="images/watch_en-US_3upnext.png" width="220"> |
+
+| Phone | | |
+|---|---|---|
+| <img src="images/phone_en-US_1media.png" width="220"> | <img src="images/phone_en-US_2watchface.png" width="220"> | <img src="images/phone_en-US_3store.png" width="220"> |
 
 ### Features
 
@@ -106,6 +160,8 @@ Now in closed testing on Google Play. To join:
 3. Install the phone app: https://play.google.com/store/apps/details?id=com.dx.wearmedialike
 4. Open the phone app and tap "Install on watch" under the watch status, then tap Install on the watch. (During closed testing the app cannot be found by searching the watch's Play Store.)
 
+Please keep the app installed for the whole 14-day test (Google requires testers to stay for 14 days in a row).
+
 ### Privacy
 
 Playback information and covers travel only between your phone and your watch. Nothing is uploaded to any server.
@@ -117,6 +173,22 @@ Playback information and covers travel only between your phone and your watch. N
 **Samsung Galaxy Watch 専用**のメディアリモコンです。Samsung 純正のメディアコントローラーにない機能を追加します。
 
 > Samsung Galaxy Watch（Wear OS）専用です。他社の標準的な Wear OS ウォッチは、内蔵のメディアコントロールに「いいね」があるため不要です。
+
+![](images/feature_ja-JP.png)
+
+### デモ動画
+
+[![デモ動画](https://img.youtube.com/vi/vOLNG0VZwnc/hqdefault.jpg)](https://youtu.be/vOLNG0VZwnc)
+
+### 画面
+
+| ウォッチ | | |
+|---|---|---|
+| <img src="images/watch_ja-JP_1remote.png" width="220"> | <img src="images/watch_ja-JP_2liked.png" width="220"> | <img src="images/watch_ja-JP_3upnext.png" width="220"> |
+
+| スマホ | | |
+|---|---|---|
+| <img src="images/phone_ja-JP_1media.png" width="220"> | <img src="images/phone_ja-JP_2watchface.png" width="220"> | <img src="images/phone_ja-JP_3store.png" width="220"> |
 
 ### 特長
 
@@ -141,6 +213,8 @@ Playback information and covers travel only between your phone and your watch. N
 2. テスターに登録：https://play.google.com/apps/testing/com.dx.wearmedialike
 3. スマホにアプリをインストール：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
 4. スマホアプリを開き、ウォッチの状態の下にある「ウォッチにインストール」をタップし、ウォッチで「インストール」をタップします。（クローズドテスト中は、ウォッチの Play ストアで検索しても表示されません。）
+
+テスト期間の 14 日間はアプリを削除しないでください（Google の規定で、テスターが 14 日間続けて参加する必要があります）。
 
 ### プライバシー
 
