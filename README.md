@@ -39,7 +39,7 @@
 
 ### 需求
 
-- Samsung Galaxy Watch，Wear OS 3 以上
+- Samsung Galaxy Watch4 及之後的機型（Wear OS 3 以上）
 - 與手錶配對的 Android 9 以上手機
 - 手機版與手錶版都要安裝
 
@@ -93,7 +93,7 @@
 
 ### 需求
 
-- Samsung Galaxy Watch，Wear OS 3 及以上
+- Samsung Galaxy Watch4 及之后的机型（Wear OS 3 及以上）
 - 与手表配对的 Android 9 及以上手机
 - 手机版与手表版都需要安装
 
@@ -147,7 +147,7 @@ A media remote **made for Samsung Galaxy Watch**, adding what Samsung's built-in
 
 ### Requirements
 
-- Samsung Galaxy Watch with Wear OS 3 or later
+- Samsung Galaxy Watch4 or newer (Wear OS 3 or later)
 - A paired Android phone with Android 9 or later
 - Install both the phone app and the watch app
 
@@ -201,7 +201,7 @@ Playback information and covers travel only between your phone and your watch. N
 
 ### 必要なもの
 
-- Wear OS 3 以降の Samsung Galaxy Watch
+- Samsung Galaxy Watch4 以降の機種（Wear OS 3 以降）
 - ウォッチとペアリングした Android 9 以降のスマホ
 - スマホ版とウォッチ版の両方をインストール
 
