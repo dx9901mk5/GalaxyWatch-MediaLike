@@ -27,7 +27,12 @@
 
 ### 下載
 
-即將在 Google Play 上架。
+目前在 Google Play 封閉測試中，歡迎加入：
+
+1. 加入測試群組：https://groups.google.com/g/dx-file-manager-testers
+2. 申請成為測試人員：https://play.google.com/apps/testing/com.dx.wearmedialike
+3. 在手機安裝 App：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
+4. 打開手機 App，在「手錶狀態」下方按「在手錶上安裝」，再到手錶上按「安裝」。（封閉測試期間，手錶的 Play 商店搜尋不到這個 App。）
 
 ### 隱私
 
@@ -58,7 +63,12 @@
 
 ### 下载
 
-即将在 Google Play 上架。
+目前在 Google Play 封闭测试中，欢迎加入：
+
+1. 加入测试群组：https://groups.google.com/g/dx-file-manager-testers
+2. 申请成为测试人员：https://play.google.com/apps/testing/com.dx.wearmedialike
+3. 在手机安装应用：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
+4. 打开手机应用，在“手表状态”下方点“在手表上安装”，再到手表上点“安装”。（封闭测试期间，手表的 Play 商店搜索不到这个应用。）
 
 ### 隐私
 
@@ -89,7 +99,12 @@ A media remote **made for Samsung Galaxy Watch**, adding what Samsung's built-in
 
 ### Download
 
-Coming soon to Google Play.
+Now in closed testing on Google Play. To join:
+
+1. Join the tester group: https://groups.google.com/g/dx-file-manager-testers
+2. Become a tester: https://play.google.com/apps/testing/com.dx.wearmedialike
+3. Install the phone app: https://play.google.com/store/apps/details?id=com.dx.wearmedialike
+4. Open the phone app and tap "Install on watch" under the watch status, then tap Install on the watch. (During closed testing the app cannot be found by searching the watch's Play Store.)
 
 ### Privacy
 
@@ -120,7 +135,12 @@ Playback information and covers travel only between your phone and your watch. N
 
 ### ダウンロード
 
-Google Play で近日公開予定です。
+現在 Google Play でクローズドテスト中です。参加方法：
+
+1. テスターグループに参加：https://groups.google.com/g/dx-file-manager-testers
+2. テスターに登録：https://play.google.com/apps/testing/com.dx.wearmedialike
+3. スマホにアプリをインストール：https://play.google.com/store/apps/details?id=com.dx.wearmedialike
+4. スマホアプリを開き、ウォッチの状態の下にある「ウォッチにインストール」をタップし、ウォッチで「インストール」をタップします。（クローズドテスト中は、ウォッチの Play ストアで検索しても表示されません。）
 
 ### プライバシー
 
