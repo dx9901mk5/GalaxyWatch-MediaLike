@@ -35,7 +35,8 @@
 - 播放／暫停、上一首、下一首，轉錶圈調整手機音量。
 - 以專輯封面作為遙控器背景。
 - 手機開始播放時，錶面下方出現提示小點，點一下開啟遙控器；暫停一段時間後自動收起。
-- 介面支援繁體中文、简体中文、English、日本語。
+- 手錶畫面頂端的時間旁顯示手錶本身的電量，充電時多一個 ⚡。
+- 介面支援繁體中文、简体中文、English、日本語，可在手機 App 的「語言」選單切換，手錶會跟著手機的語言。
 
 ### 需求
 
@@ -89,7 +90,8 @@
 - 播放／暂停、上一首、下一首，旋转表圈调节手机音量。
 - 以专辑封面作为遥控器背景。
 - 手机开始播放时，表盘下方出现提示小点，点一下打开遥控器；暂停一段时间后自动收起。
-- 界面支持繁體中文、简体中文、English、日本語。
+- 手表界面顶部的时间旁显示手表本身的电量，充电时多一个 ⚡。
+- 界面支持繁體中文、简体中文、English、日本語，可在手机 App 的「语言」菜单切换，手表会跟随手机的语言。
 
 ### 需求
 
@@ -143,7 +145,8 @@ A media remote **made for Samsung Galaxy Watch**, adding what Samsung's built-in
 - Play / pause, previous, next, and turn the bezel to change the phone volume.
 - The album cover is shown behind the controls.
 - When your phone starts playing, a dot appears under the watch face clock; tap it to open the remote. It hides after the music has been paused for a while.
-- Available in Traditional Chinese, Simplified Chinese, English and Japanese.
+- The watch's own battery level is shown next to the clock at the top of the screen, with ⚡ while charging.
+- Available in Traditional Chinese, Simplified Chinese, English and Japanese. Pick one from the Language menu in the phone app; the watch follows the phone's language.
 
 ### Requirements
 
@@ -197,7 +200,8 @@ Playback information and covers travel only between your phone and your watch. N
 - 再生／一時停止、前の曲、次の曲、ベゼルを回してスマホの音量を調整。
 - アルバムジャケットをリモコンの背景に表示。
 - スマホで再生が始まると、文字盤の時計の下に小さな点が表示され、タップでリモコンを開けます。一時停止がしばらく続くと自動で消えます。
-- 繁體中文、简体中文、English、日本語に対応。
+- 画面上部の時刻の横にウォッチ本体のバッテリー残量を表示（充電中は ⚡ 付き）。
+- 繁體中文、简体中文、English、日本語に対応。スマホアプリの「言語」メニューで切り替えでき、ウォッチもスマホの言語に合わせて切り替わります。
 
 ### 必要なもの
 
